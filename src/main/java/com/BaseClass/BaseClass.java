@@ -60,7 +60,7 @@ public class BaseClass {
 		}
 
 		driver.get(appUrl);
-		driver.manage().window().maximize();
+		driver.manage().window().setSize(new org.openqa.selenium.Dimension(1920, 1080));
 		initializeWait();
 		return driver;
 	}
