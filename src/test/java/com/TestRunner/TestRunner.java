@@ -9,7 +9,7 @@ import io.cucumber.junit.Cucumber;
 import io.cucumber.junit.CucumberOptions;
 
 @RunWith(Cucumber.class)
-@CucumberOptions(features = "src\\test\\java\\CareIQ\\Login.feature",
+@CucumberOptions(features = "src/test/java/CareIQ",
 glue = {"com.StepDefinition","com.Hooks"},
 dryRun = false,
 plugin = {"pretty","summary","html:target/cucumber-reports/cucumber.html",
