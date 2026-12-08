@@ -124,7 +124,7 @@ Feature: Care IQ Login Functionality
 
     Examples:
       | ID            | name  | bloodgroup | Primarynum | alternatenum | email            | address                       | city    | zipcode |
-      | MNX2345785678 | Brain | AB+        | 9443409066 | 9089785678   | domnic@gmail.com | 2nd, Main road, Devaraj nagar | Chennai | 600119  |
+      | MNX2345785679 | Brain | AB+        | 9443409067 | 9089785679   | domnic1@gmail.com | 2nd, Main road, Devaraj nagar | Chennai | 600119 |
 
   @careiq @duplicatepatient
   Scenario Outline: User register a duplicate patient using same mobile number
@@ -135,7 +135,7 @@ Feature: Care IQ Login Functionality
 
     Examples:
       | Id           | name     | bloodgroup | primarynumber | alternatenumber | email           | address           | city  | zipcode |
-      | MXC453657889 | Gokul JR | 0+         | 9443409966    | 7689096578      | gokul@gmail.com | 214, North Street | Salam | 602010  |
+      | MXC453657889 | Gokul JR | 0+ | 9443409067 | 7689096578 | gokul@gmail.com | 214, North Street | Salam | 602010 |
 
   @careiq @appointment
   Scenario: User verify the Appointment module
