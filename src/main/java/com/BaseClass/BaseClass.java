@@ -16,6 +16,7 @@ import java.time.Duration;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.chrome.ChromeOptions;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.Select;
 import org.openqa.selenium.support.ui.WebDriverWait;
@@ -45,7 +46,12 @@ public class BaseClass {
     public static WebDriverWait wait;
     
     public static WebDriver browserLaunch() {
-		driver=new ChromeDriver();
+		ChromeOptions options = new ChromeOptions();
+		options.addArguments("--headless=new");
+		options.addArguments("--no-sandbox");
+		options.addArguments("--disable-dev-shm-usage");
+		options.addArguments("--window-size=1920,1080");
+		driver = new ChromeDriver(options);
 		
 		String appUrl = System.getProperty("APP_URL" , "https://d2rzqpl2btlsny.cloudfront.net/auth/login");
 
@@ -513,4 +519,3 @@ public class BaseClass {
     }
 
 }
-
