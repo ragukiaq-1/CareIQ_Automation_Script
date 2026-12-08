@@ -67,7 +67,7 @@ public class BaseClass {
  
     // 1. Initialize WebDriver and Wait
     public static void initializeWait() {
-        wait = new WebDriverWait(driver, Duration.ofSeconds(10));
+        wait = new WebDriverWait(driver, Duration.ofSeconds(20));
     }
  
     // 2. Click Element
