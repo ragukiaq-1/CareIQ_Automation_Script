@@ -1,0 +1,10 @@
+target/
+
+allure-report/
+allure-results/
+
+cucumber-reports/ 
+
+.classpath 
+.project
+.settings
